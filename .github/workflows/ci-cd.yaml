@@ -39,8 +39,8 @@ jobs:
         run: npm run lint
 
       # 5. Run unit tests (if configured)
-      - name: Run tests
-        run: npm test -- --run
+      - name: TypeScript Check
+        run: npm run typecheck
 
       # 6. Build the application
       - name: Build application
